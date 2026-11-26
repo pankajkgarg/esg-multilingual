@@ -8,7 +8,7 @@ A multilingual, MIT-licensed drop-in replacement for [FinBERT-ESG](https://huggi
 | Spanish news headlines ([esg-spanish-events](https://huggingface.co/datasets/DReggio/esg-spanish-events), n=1,468) | 0.222 | **0.756** | +53.4 |
 | Korean ([twice_kr_esg_cls](https://huggingface.co/datasets/nmixx-fin/twice_kr_esg_cls), n=1,000, zero-shot) | 0.055 | **0.550** | +49.5 |
 
-**Model:** [northlight-ai/finbert-esg-multilingual-small](https://huggingface.co/northlight-ai/finbert-esg-multilingual-small) · **Try it in your browser:** [demo Space](https://huggingface.co/spaces/northlight-ai/esg-multilingual-demo)
+**DOI:** [10.57967/hf/11884](https://doi.org/10.57967/hf/11884) · **Model:** [northlight-ai/finbert-esg-multilingual-small](https://huggingface.co/northlight-ai/finbert-esg-multilingual-small) · **Try it in your browser:** [demo Space](https://huggingface.co/spaces/northlight-ai/esg-multilingual-demo)
 
 ## One-line swap
 
@@ -29,6 +29,19 @@ python eval_en.py      # GPU 0; pass -1 for CPU
 ```
 
 Prints macro-F1 0.644 for FinBERT-ESG and 0.723 for this model. Confidence intervals, the Spanish and Korean evaluation, training data and limitations are on the [model card](https://huggingface.co/northlight-ai/finbert-esg-multilingual-small).
+
+## Citation
+
+```bibtex
+@misc{garg2026finbertesgmultilingual,
+  author    = {Garg, Pankaj},
+  title     = {finbert-esg-multilingual-small: A Multilingual, MIT-Licensed Drop-in Replacement for FinBERT-ESG},
+  year      = {2026},
+  publisher = {Hugging Face},
+  doi       = {10.57967/hf/11884},
+  url       = {https://huggingface.co/northlight-ai/finbert-esg-multilingual-small}
+}
+```
 
 ## Licence
 
